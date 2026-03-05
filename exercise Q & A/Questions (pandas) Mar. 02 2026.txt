@@ -1,0 +1,16 @@
+
+
+What are the parameters that can be passed into the reset_index?
+
+Parameters
+
+level: Specifies the levels to reset. Default resets all levels.
+
+drop: If True, the old index is not added as a column.
+
+inplace: If True, modifies the DataFrame in place.
+
+col_level: For multi-level columns, specifies which level to reset.
+
+col_fill: For multi-level columns, specifies how the other levels are named.
+

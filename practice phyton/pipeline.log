@@ -1,0 +1,9 @@
+2026-02-27 13:49:03,722 - INFO - Record {'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully validated.
+2026-02-27 13:53:52,695 - INFO - Record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully validated.
+2026-02-27 13:56:09,905 - INFO - Record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully validated.
+2026-02-27 13:56:38,369 - INFO - record:{row} was successfully cleaned.
+2026-02-27 13:56:38,370 - INFO - Record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully validated.
+2026-02-27 13:57:11,418 - INFO - record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully cleaned.
+2026-02-27 13:57:11,418 - INFO - Record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully validated.
+2026-02-27 14:27:07,751 - INFO - record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully cleaned.
+2026-02-27 14:27:07,751 - INFO - Record:{'name': 'Tom', 'age': '25', 'salary': '4000'} was successfully validated.
